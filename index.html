@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StyleKart57 - Fashion Store</title>
+  <style>
+    :root { --brand:#1a1a3c; --accent:#ff6b6b; --muted:#666; }
+    body { margin:0; font-family:Inter,Arial,Helvetica,sans-serif; background:#f6f7fb; color:#111; }
+
+    header { position:sticky; top:0; background:var(--brand); color:#fff;
+      display:flex; align-items:center; gap:16px; padding:12px 20px; z-index:50; }
+    header img { height:52px; border-radius:8px; }
+
+    .container { max-width:1100px; margin:24px auto; padding:0 16px; }
+
+    .hero {
+      background:url('https://images.pexels.com/photos/2983461/pexels-photo-2983461.jpeg') center/cover;
+      height:260px; border-radius:12px; display:flex; align-items:center;
+      justify-content:center; color:white; font-size:28px; font-weight:700;
+      text-shadow:0 2px 8px rgba(0,0,0,0.45);
+    }
+
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:18px; margin-top:18px; }
+
+    .card {
+      background:#fff; border-radius:12px; padding:12px;
+      box-shadow:0 6px 18px rgba(20,20,50,0.06);
+      display:flex; flex-direction:column; transition:0.3s;
+    }
+    .card:hover { transform:translateY(-5px); box-shadow:0 8px 24px rgba(0,0,0,0.12); }
+
+    .card img { width:100%; height:200px; object-fit:cover; border-radius:8px; }
+    .card h4 { margin:10px 0 6px; font-size:16px; }
+    .price { font-weight:700; color:var(--brand); }
+    .btn { background:var(--brand); color:#fff; padding:8px 12px; border-radius:8px;
+      text-decoration:none; display:inline-block; margin-top:auto; }
+
+    .cart { margin-left:auto; display:flex; align-items:center; gap:8px; }
+    .cart .count { background:var(--accent); padding:4px 8px; border-radius:20px;
+      color:#fff; font-weight:700; }
+
+    footer { margin-top:28px; padding:20px; text-align:center; color:#fff;
+      background:#0f1730; }
+
+    .sticky-cart {
+      position:fixed; bottom:14px; left:50%; transform:translateX(-50%);
+      background:var(--brand); color:#fff; padding:12px 18px; border-radius:50px;
+      box-shadow:0 8px 18px rgba(0,0,0,0.25);
+      text-decoration:none; font-weight:700;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="https://i.imgur.com/OmY7M1G.png" alt="StyleKart57" />
+    <h1 style="font-size:18px;margin:0">StyleKart57</h1>
+    <nav style="margin-left:24px;color:#fff;display:flex;gap:12px;align-items:center">
+      <a href="#products" style="color:#fff;text-decoration:none">Products</a>
+      <a href="#contact" style="color:#fff;text-decoration:none">Contact</a>
+    </nav>
+    <div class="cart">
+      <a href="#cart" style="color:#fff;text-decoration:none">Cart</a>
+      <div class="count" id="cart-count">0</div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <div class="hero">Fashion That Fits Your Style — StyleKart57</div>
+
+    <section id="products">
+      <h2>Our Products</h2>
+      <div class="grid">
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/2983461/pexels-photo-2983461.jpeg" />
+          <h4>Stylish Women's Kurti</h4>
+          <p class="price">₹499</p>
+          <a class="btn" href="#">Add to Cart</a>
+        </div>
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/6311395/pexels-photo-6311395.jpeg" />
+          <h4>Men's Formal Shirt</h4>
+          <p class="price">₹799</p>
+          <a class="btn" href="#">Add to Cart</a>
+        </div>
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/7679654/pexels-photo-7679654.jpeg" />
+          <h4>Cotton Casual Top</h4>
+          <p class="price">₹399</p>
+          <a class="btn" href="#">Add to Cart</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:26px;background:#fff;padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(20,20,50,0.06);">
+      <h2>Contact Us</h2>
+      <p>For orders & support, message us on WhatsApp:</p>
+      <h3>📞 <a href="https://wa.me/919492920873" target="_blank">+91-9492920873</a></h3>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2025 StyleKart57 — WhatsApp Orders: +91-9492920873
+  </footer>
+
+  <a class="sticky-cart" href="https://wa.me/919492920873" target="_blank">
+    Chat on WhatsApp
+  </a>
+
+  <script>
+    const WHATSAPP_NUMBER = '919492920873';
+  </script>
+</body>
+  </html>
+  
